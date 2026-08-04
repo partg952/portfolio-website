@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SITE, EXPERIENCE, PROJECTS } from '../siteConfig.js';
 import { getAllPosts, formatDate } from '../lib/posts.js';
+import ResumeModal from '../components/ResumeModal.jsx';
 
 export default function Home() {
   const recentPosts = getAllPosts().slice(0, 3);
+  const [showResume, setShowResume] = useState(false);
 
   return (
     <>
@@ -17,7 +20,9 @@ export default function Home() {
           <div className="cta-stack">
             <Link to="/blog" className="btn btn-solid">Read the blog</Link>
             <a href={`mailto:${SITE.email}`} className="btn btn-outline">Get in touch</a>
-            <a href={SITE.resume} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Resume</a>
+            <button type="button" className="btn btn-outline" onClick={() => setShowResume(true)}>
+              Show resume
+            </button>
           </div>
 
           <div className="working-on">
@@ -145,6 +150,8 @@ export default function Home() {
         )}
         <p className="all-posts"><Link to="/blog">All posts &rarr;</Link></p>
       </section>
+
+      {showResume && <ResumeModal onClose={() => setShowResume(false)} />}
     </>
   );
 }
