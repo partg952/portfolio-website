@@ -24,10 +24,10 @@ a{color:#00a}a:visited{color:#a0a}a:hover,a:visited:hover{color:#000}
 ul{list-style:none}
 li{line-height:1.75em}
 .k{color:#666;font-family:monospace;font-size:80%}
-@media(prefers-color-scheme:dark){
-body{background:#111;color:#ddd}h1.title{color:#f66}a{color:#8ab4ff}a:visited{color:#d58aff}a:hover,a:visited:hover{color:#fff}.k{color:#999}}
+html:not([data-theme=light]) body{background:#111;color:#ddd}html:not([data-theme=light]) h1.title{color:#f66}html:not([data-theme=light]) a{color:#8ab4ff}html:not([data-theme=light]) a:visited{color:#d58aff}html:not([data-theme=light]) a:hover,html:not([data-theme=light]) a:visited:hover{color:#fff}html:not([data-theme=light]) .k{color:#999}html:not([data-theme=light]) pre{background:#1b1b1b}
+#tt{position:fixed;top:.6em;right:5vw;background:none;border:0;font:80% monospace;color:#888;cursor:pointer;text-decoration:underline}
 </style>
-</head>
+<script>(function(){var d=document.documentElement,t=localStorage.getItem('theme');if(t=='light')d.setAttribute('data-theme','light');addEventListener('DOMContentLoaded',function(){var b=document.createElement('button');b.id='tt';function s(){b.textContent=d.getAttribute('data-theme')=='light'?'dark':'light'}s();b.onclick=function(){if(d.getAttribute('data-theme')=='light'){d.removeAttribute('data-theme');localStorage.setItem('theme','dark')}else{d.setAttribute('data-theme','light');localStorage.setItem('theme','light')}s()};document.body.appendChild(b)})})()</script></head>
 <body>
 <div class="site">
 <img id="photo" src="pfp.jpg" alt="">
