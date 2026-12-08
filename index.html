@@ -24,10 +24,10 @@ a{color:#00a}a:visited{color:#a0a}a:hover,a:visited:hover{color:#000}
 ul{list-style:none}
 li{line-height:1.75em}
 .k{color:#666;font-family:monospace;font-size:80%}
-html:not([data-theme=light]) body{background:#111;color:#ddd}html:not([data-theme=light]) h1.title{color:#f66}html:not([data-theme=light]) a{color:#8ab4ff}html:not([data-theme=light]) a:visited{color:#d58aff}html:not([data-theme=light]) a:hover,html:not([data-theme=light]) a:visited:hover{color:#fff}html:not([data-theme=light]) .k{color:#999}html:not([data-theme=light]) pre{background:#1b1b1b}
+html[data-theme=dark] body{background:#111;color:#ddd}html[data-theme=dark] h1.title{color:#f66}html[data-theme=dark] a{color:#8ab4ff}html[data-theme=dark] a:visited{color:#d58aff}html[data-theme=dark] a:hover,html[data-theme=dark] a:visited:hover{color:#fff}html[data-theme=dark] .k{color:#999}html[data-theme=dark] pre{background:#1b1b1b}
 #tt{position:fixed;top:.6em;right:5vw;background:none;border:0;font:80% monospace;color:#888;cursor:pointer;text-decoration:underline}
 </style>
-<script>(function(){var d=document.documentElement,t=localStorage.getItem('theme');if(t=='light')d.setAttribute('data-theme','light');addEventListener('DOMContentLoaded',function(){var b=document.createElement('button');b.id='tt';function s(){b.textContent=d.getAttribute('data-theme')=='light'?'dark':'light'}s();b.onclick=function(){if(d.getAttribute('data-theme')=='light'){d.removeAttribute('data-theme');localStorage.setItem('theme','dark')}else{d.setAttribute('data-theme','light');localStorage.setItem('theme','light')}s()};document.body.appendChild(b)})})()</script></head>
+<script>(function(){var d=document.documentElement,t=localStorage.getItem('theme');if(t=='dark')d.setAttribute('data-theme','dark');addEventListener('DOMContentLoaded',function(){var b=document.createElement('button');b.id='tt';function s(){b.textContent=d.getAttribute('data-theme')=='dark'?'light':'dark'}s();b.onclick=function(){if(d.getAttribute('data-theme')=='dark'){d.removeAttribute('data-theme');localStorage.setItem('theme','light')}else{d.setAttribute('data-theme','dark');localStorage.setItem('theme','dark')}s()};document.body.appendChild(b)})})()</script></head>
 <body>
 <div class="site">
 <img id="photo" src="pfp.jpg" alt="">
