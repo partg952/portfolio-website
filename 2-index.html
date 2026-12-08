@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Parth Sharma</title>
+<meta name="description" content="Home page of Parth Sharma, a backend and systems programmer in Delhi, India.">
+<link rel="icon" href="favicon.svg">
+<style>
+*{margin:0;padding:0}
+body{background:#fff;color:#000;font:14px sans-serif}
+.site{font-size:110%;max-width:none;margin:1.5em 0;padding:.5em 5vw;line-height:1.5em}
+section{display:grid;grid-template-columns:minmax(140px,1fr) 4fr;gap:0 2em}
+section{padding-top:2em}section h2{margin:0}section>div>p:first-child,section>div>ul:first-child{margin-top:0}
+section>div{max-width:60em}
+.intro{max-width:60em}
+@media(max-width:700px){section{display:block}section h2{margin:0 0 1em}}
+h1,h2{font-size:125%}
+h1.title{color:#a00;margin-bottom:2em}
+h2{margin:2em 0 1em}
+p,ul{margin:1em 0}
+a{color:#00a}a:visited{color:#a0a}a:hover,a:visited:hover{color:#000}
+#photo{float:right;margin:0 0 1em 1em;width:90px;height:90px;object-fit:cover;border-radius:4px}
+ul{list-style:none}
+li{line-height:1.75em}
+.k{color:#666;font-family:monospace;font-size:80%}
+html:not([data-theme=light]) body{background:#111;color:#ddd}html:not([data-theme=light]) h1.title{color:#f66}html:not([data-theme=light]) a{color:#8ab4ff}html:not([data-theme=light]) a:visited{color:#d58aff}html:not([data-theme=light]) a:hover,html:not([data-theme=light]) a:visited:hover{color:#fff}html:not([data-theme=light]) .k{color:#999}html:not([data-theme=light]) pre{background:#1b1b1b}
+#tt{position:fixed;top:.6em;right:5vw;background:none;border:0;font:80% monospace;color:#888;cursor:pointer;text-decoration:underline}
+</style>
+<script>(function(){var d=document.documentElement,t=localStorage.getItem('theme');if(t=='light')d.setAttribute('data-theme','light');addEventListener('DOMContentLoaded',function(){var b=document.createElement('button');b.id='tt';function s(){b.textContent=d.getAttribute('data-theme')=='light'?'dark':'light'}s();b.onclick=function(){if(d.getAttribute('data-theme')=='light'){d.removeAttribute('data-theme');localStorage.setItem('theme','dark')}else{d.setAttribute('data-theme','light');localStorage.setItem('theme','light')}s()};document.body.appendChild(b)})})()</script></head>
+<body>
+<div class="site">
+<img id="photo" src="pfp.jpg" alt="">
+<h1 class="title">Parth Sharma</h1>
+
+<p class="intro">I am a backend and systems programmer in Delhi, India. I write Go and Rust and I'm getting into eBPF and observability. I'm a third-year B.Tech IT student, and I'm open to internships. For more details, you can read my <a href="parth-sharma-resume.pdf">resume</a> or check out my <a href="https://github.com/partg952">open-source code</a>.</p>
+
+<section><h2>Open source</h2><div><p>I have <a href="https://gitlab.com/dankparth">20+ merged merge requests</a> in GitLab since Dec 2025, in the <a href="https://gitlab.com/gitlab-org/cli/-/merge_requests/3859">glab CLI</a>, the contributors platform, the Runner and the <a href="https://gitlab.com/gitlab-org/gitlab/-/merge_requests/267734">MCP server</a>. I completed the Co-Create cohort in Nov 2026.</p></div></section>
+<section><h2>Projects</h2><div><ul>
+<li><a href="https://github.com/partg952/bracelet-ci">BraceletCI</a>: distributed CI platform <span class="k">Go</span></li>
+<li><a href="https://github.com/partg952/hamlet">Hamlet</a>: eBPF application profiler, work in progress <span class="k">Rust</span></li>
+<li><a href="https://github.com/partg952/xdp-firewall">XDP Firewall</a>: kernel packet filter <span class="k">Rust</span></li>
+<li><a href="https://github.com/partg952/Genet-Docker-Client">Genet</a>: Docker desktop client <span class="k">Rust</span></li>
+<li><a href="https://github.com/partg952/torrent-client">Torrent Client</a>: BitTorrent client, work in progress <span class="k">Rust</span></li>
+<li><a href="https://github.com/partg952/chip8-emu">CHIP-8 Emulator</a>: emulator with a debugger <span class="k">Rust</span></li>
+</ul></div></section>
+<section id="writing"><h2>Writing</h2><div><ul>
+<li><span class="k">25 Jul 2026</span> &ndash; <a href="blog/building-this-site.html">Building this site</a></li>
+<li><span class="k">20 Jul 2026</span> &ndash; <a href="blog/hello-world.html">Hello, world</a></li>
+</ul></div></section>
+<section><h2>Skills</h2><div><ul>
+<li><span class="k">Languages</span> Go, Rust, JavaScript, TypeScript, Ruby, SQL</li>
+<li><span class="k">Systems</span> eBPF (Aya), Linux, Docker, concurrency</li>
+<li><span class="k">Backend</span> PostgreSQL, Redis, GraphQL, REST</li>
+</ul></div></section>
+<section><h2>Education</h2><div><p>B.Tech in Information Technology, Bhagwan Parshuram Institute of Technology, Delhi. <span class="k">2024 - 2028</span></p></div></section>
+<section><h2>Contact</h2><div><p><a href="mailto:parth0904.official@gmail.com">parth0904.official@gmail.com</a><br>
+<a href="https://github.com/partg952">GitHub</a> &middot; <a href="https://gitlab.com/dankparth">GitLab</a> &middot; <a href="https://linkedin.com/in/parth-sharma-7919b435a">LinkedIn</a></p>
+</div></section>
+</div>
+</body></html>
