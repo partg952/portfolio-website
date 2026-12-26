@@ -16,14 +16,15 @@ section>div{max-width:60em}
 .intro{max-width:60em}
 @media(max-width:700px){section{display:block}section h2{margin:0 0 1em}}
 h1,h2{font-size:125%}
-h1.title{grid-area:title;color:#a00;margin:0 0 .8em}
+.title-row{grid-area:title;display:flex;align-items:baseline;gap:1em;margin-bottom:.8em}
+h1.title{color:#a00;margin:0}
 h2{margin:2em 0 1em}
 p,ul{margin:1em 0}
 a{color:#00a}a:visited{color:#a0a}a:hover,a:visited:hover{color:#000}
-.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) 160px;grid-template-areas:"title photo" "intro photo";column-gap:2em;align-items:start}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1fr) 240px;grid-template-areas:"title photo" "intro photo";column-gap:2em;align-items:start}
 .intro{grid-area:intro;max-width:60em;margin:0}
-#photo{grid-area:photo;width:160px;height:160px;object-fit:cover;border-radius:4px}
-@media(max-width:700px){.intro-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "photo" "intro"}#photo{margin:0 0 1em}}
+#photo{grid-area:photo;width:240px;height:auto;object-fit:cover;border-radius:4px}
+@media(max-width:700px){.intro-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "photo" "intro"}#photo{width:100%;max-width:340px;height:auto;margin:0 0 1em}}
 ul{list-style:none}
 li{line-height:1.75em}
 .k{color:#666;font-family:monospace;font-size:80%}
@@ -34,7 +35,7 @@ html[data-theme=dark] body{background:#111;color:#ddd}html[data-theme=dark] h1.t
 <body>
 <div class="site">
 <div class="intro-grid">
-<h1 class="title">Parth Sharma</h1>
+<div class="title-row"><h1 class="title">Parth Sharma</h1><a class="resume-top" href="resume.pdf" target="_blank" rel="noopener">Resume</a></div>
 <img id="photo" src="pfp.jpg" alt="">
 <p class="intro">I am a backend and systems programmer in Delhi, India. I write Go and Rust and I'm getting into eBPF and observability. I'm a third-year B.Tech IT student, and I'm open to internships. For more details, you can read my <a href="resume.pdf" download="Parth-Sharma-Resume.pdf">resume</a> or check out my <a href="https://github.com/partg952">open-source code</a>.</p>
 </div>
